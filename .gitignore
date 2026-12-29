@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
+.env
+*.pyc
+
+data/
+models/
+reports/
+local_notebooks/
