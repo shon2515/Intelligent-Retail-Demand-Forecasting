@@ -28,6 +28,37 @@ LightGBM achieved approximately a 27.5% reduction
 in cross-validation RMSLE compared with the
 Seasonal Naive baseline.
 
+## Key Results & Visualizations
+
+### Model Performance Benchmark
+
+LightGBM achieved a 27.5% reduction in mean
+cross-validation RMSLE compared with Seasonal Naive.
+
+![Model Benchmark](assets/model_benchmark.png)
+
+### Actual vs Predicted Sales
+
+Final historical holdout evaluation comparing
+LightGBM forecasts against actual sales and
+the seasonal baseline.
+
+![Actual vs Predicted](assets/actual_vs_predicted.png)
+
+### Explainable AI — SHAP Analysis
+
+Historical rolling sales averages and promotional
+information were among the most influential features.
+
+![SHAP Feature Importance](assets/shap_feature_importance.png)
+
+### 16-Day Retail Sales Forecast
+
+Final demand forecast generated for the historical
+Kaggle competition test period.
+
+![Future Sales Forecast](assets/future_sales_forecast.png)
+
 ## Project Workflow
 
 1. Data Understanding and Quality Assessment
